@@ -34,20 +34,20 @@ const EducationEntry = ({ entry: [type, name, detail], last }: EntryProps) => {
       {!last && (
         <span
           aria-hidden="true"
-          className="absolute top-3 left-[9px] h-full w-[2px] bg-[var(--line)]"
+          className="absolute top-3 left-2.25 h-full w-0.5 bg-(--line)"
         >
           <motion.span
-            className="block h-full origin-top bg-[var(--red)]"
+            className="block h-full origin-top bg-(--red)"
             style={{ scaleY: reduced ? 1 : scrollYProgress }}
           />
         </span>
       )}
       <span
         aria-hidden="true"
-        className="absolute top-3 left-0 grid size-[20px] -translate-y-1/2 place-items-center rounded-full border-2 border-[var(--red)] bg-[var(--bg)]"
+        className="absolute top-3 left-0 grid size-5 -translate-y-1/2 place-items-center rounded-full border-2 border-(--red) bg-(--bg)"
       >
         <motion.span
-          className="size-[10px] rounded-full bg-[var(--red)]"
+          className="size-2.5 rounded-full bg-(--red)"
           style={{ scale: reduced ? 1 : arrival }}
         />
       </span>
